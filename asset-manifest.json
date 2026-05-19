@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/mode-trainer/static/js/main.5fa3e0d9.js",
+    "index.html": "/mode-trainer/index.html",
+    "main.5fa3e0d9.js.map": "/mode-trainer/static/js/main.5fa3e0d9.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.5fa3e0d9.js"
+  ]
+}
